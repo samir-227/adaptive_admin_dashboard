@@ -1,16 +1,34 @@
-# adaptive_admin_dashboard
+# Adaptive Admin Dashboard
 
-A new Flutter project.
+A responsive Flutter admin dashboard that adapts its layout across mobile, tablet and desktop screen sizes.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Adaptive layout with dedicated mobile, tablet and desktop views
+- Dashboard overview with balance, income and expenses cards
+- Income chart visualisation
+- All-expenses section with expense item cards
+- Quick invoice form
+- Latest transactions list
+- Custom drawer / side menu navigation
 
-A few resources to get you started if this is your first Flutter project:
+## Tech stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter and Dart
+- `fl_chart` for charts
+- `expandable_page_view`, `flutter_svg` and `device_preview` for UI
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Architecture
+
+The UI is organised into reusable widgets (cards, charts, invoice and transaction sections) with layout selection based on screen width, so each form factor gets a layout designed for it rather than a stretched mobile view.
+
+## Getting started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Author
+
+Samir Medhat Elnawawy — https://github.com/samir-227
